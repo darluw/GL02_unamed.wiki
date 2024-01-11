@@ -1,7 +1,7 @@
 Bienvenue dans le guide de démarrage utilisateur, ici nous allons vous expliquer les fonctions de notre logiciel
 qui permet de gérer et passer des examens en ligne. Ce guide vous aidera à naviguer facilement dans le logiciel.
 
-     Installation et Configuration
+1)Installation et Configuration
 
 -Installation: 
 
@@ -21,7 +21,7 @@ Accédez à votre profil pour mettre à jour vos informations.
 -Navigation dans l'Interface:
 Découvrez l'interface intuitive du logiciel, facilitant l'accès à toutes les fonctionnalités.
 
-Gestion des Examens 
+2)Gestion des Examens 
 
 -Chargement d'un Examen: 
 
@@ -35,7 +35,7 @@ Familiarisez-vous avec les différents types de questions disponibles.
 
 Utilisez la fonction de recherche pour trouver des questions spécifiques et les ajouter à votre examen.
 
--Analyse des Résultats et Feedback
+3)Analyse des Résultats et Feedback
 
 Lors du passage d'un examen, vous obtiendrez votre score et pourrez voir vos erreurs
 
