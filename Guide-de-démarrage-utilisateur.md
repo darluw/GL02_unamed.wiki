@@ -43,6 +43,6 @@ Lors du passage d'un examen, vous obtiendrez votre score et pourrez voir vos err
 
 Explorez des fonctionnalités supplémentaires comme la création de cartes de visite.
 
-Conclusion
+
 
 Nous espérons que ce guide vous aidera à tirer le meilleur parti de notre logiciel.
