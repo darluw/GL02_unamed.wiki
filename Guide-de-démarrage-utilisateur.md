@@ -1,7 +1,7 @@
 Bienvenue dans le guide de démarrage utilisateur, ici nous allons vous expliquer les fonctions de notre logiciel
 qui permet de gérer et passer des examens en ligne. Ce guide vous aidera à naviguer facilement dans le logiciel.
 
-1)Installation et Configuration
+### ## 1)Installation et Configuration
 
 -Installation: 
 
